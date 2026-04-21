@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Arth | Interior Design | Coming Soon</title>
+    
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Phosphor Icons for elegant social icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind Config for Custom Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#8C1D1B', // Extracted from the logo
+                            dark: '#1A1A1A',
+                            cream: '#FAFAFA'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 1.2s ease-out forwards',
+                        'fade-in': 'fadeIn 2s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom scrollbar for a polished look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1A1A1A;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #8C1D1B;
+        }
+        
+        .glass-panel {
+            background: rgba(26, 26, 26, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Staggered animation delays */
+        .delay-100 { animation-delay: 100ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-500 { animation-delay: 500ms; }
+        .delay-700 { animation-delay: 700ms; }
+    </style>
+</head>
+<body class="bg-brand-dark text-brand-cream font-sans antialiased overflow-hidden selection:bg-brand-red selection:text-white">
+
+    <!-- Background Image with Overlay -->
+    <div class="absolute inset-0 z-0">
+        <!-- Using a high-quality interior design image from Unsplash -->
+        <img 
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" 
+            alt="Luxury Interior Background" 
+            class="w-full h-full object-cover object-center animate-fade-in"
+        />
+        <!-- Gradient overlay to ensure text readability -->
+        <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black/90"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="relative z-10 w-full h-screen flex flex-col items-center justify-center px-6 sm:px-12 lg:px-24">
+        
+        <div class="w-full max-w-4xl mx-auto flex flex-col items-center text-center">
+            
+            <!-- Logo Container -->
+            <div class="mb-10 opacity-0 animate-fade-in-up delay-100">
+                <div class="relative w-40 h-40 sm:w-48 sm:h-48 rounded-full bg-white flex items-center justify-center p-4 shadow-2xl shadow-brand-red/20 border-4 border-white/10 transition-transform duration-700 hover:scale-105">
+                    <!-- Using the uploaded image filename -->
+                    <img 
+                        src="logo.jpg" 
+                        alt="Studio Arth Logo" 
+                        class="w-full h-full object-contain rounded-full"
+                        onerror="this.onerror=null; this.src='https://placehold.co/400x400/ffffff/8C1D1B?text=Studio+Arth';"
+                    />
+                </div>
+            </div>
+
+            <!-- Typography & Messaging -->
+            <div class="opacity-0 animate-fade-in-up delay-300">
+                <p class="text-sm sm:text-base tracking-[0.3em] uppercase text-gray-300 font-light mb-4">
+                    Bespoke Interior Architecture
+                </p>
+                <h1 class="text-5xl sm:text-6xl md:text-7xl font-serif text-white mb-6 leading-tight">
+                    Coming <span class="text-brand-red italic pr-2">Soon</span>
+                </h1>
+                
+                <div class="w-24 h-px bg-brand-red mx-auto mb-8"></div>
+                
+                <p class="text-lg sm:text-xl text-gray-300 font-light max-w-2xl mx-auto mb-12 leading-relaxed">
+                    We are currently crafting our digital experience. 
+                    <br class="hidden sm:block" />Enter your email below to be notified when we launch.
+                </p>
+            </div>
+
+           
+
+            <!-- Social Links -->
+            <div class="mt-16 flex gap-6 opacity-0 animate-fade-in-up delay-700">
+                <a href="https://www.instagram.com/studio_arth?igsh=eGFzdW82dTJmdHFl" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-gray-300 hover:text-white hover:border-brand-red hover:bg-brand-red/20 transition-all duration-300">
+                    <i class="ph ph-instagram-logo text-xl"></i>
+                </a>
+                 <a href="https://www.facebook.com/share/1CrLKJiwVg/" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-gray-300 hover:text-white hover:border-brand-red hover:bg-brand-red/20 transition-all duration-300">
+                    <i class="ph ph-facebook-logo text-xl"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="absolute bottom-6 w-full text-center opacity-0 animate-fade-in delay-700">
+            <p class="text-xs text-gray-500 tracking-widest uppercase">&copy; 2026 Studio Arth. All rights reserved.</p>
+        </div>
+    </main>
+
+    <script>
+        // Simple form handling to show the success message
+        document.getElementById('notifyForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const emailInput = document.getElementById('emailInput');
+            const submitBtn = this.querySelector('button');
+            const successMessage = document.getElementById('successMessage');
+
+            // Simulate sending state
+            submitBtn.innerHTML = '<i class="ph ph-spinner animate-spin text-xl"></i>';
+            submitBtn.classList.add('opacity-80', 'cursor-not-allowed');
+
+            setTimeout(() => {
+                // Hide form, show success
+                this.classList.add('hidden');
+                successMessage.classList.remove('hidden');
+                successMessage.classList.add('animate-fade-in-up');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
