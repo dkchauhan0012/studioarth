@@ -1,0 +1,21 @@
+{
+  "name": "studioarth",
+  "version": "1.0.0",
+  "description": "Studio Arth - Bespoke Interior Design Website",
+  "scripts": {
+    "dev": "npx http-server -p 3000",
+    "build": "echo 'Static HTML site - no build step required'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "interior-design",
+    "portfolio",
+    "static-site"
+  ],
+  "author": "Studio Arth",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  },
+  "devDependencies": {}
+}
